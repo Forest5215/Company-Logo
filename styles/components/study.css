@@ -1,0 +1,22 @@
+.study {
+    padding-top: 190px;
+}
+
+.study__container {
+    display: flex;
+    flex-direction: column;
+}
+
+.study__title {
+    color:#838383;;
+}
+
+.study__quote {
+    font-size: 36px;
+    font-weight: 500;
+    padding-top: 50px;
+}
+
+.study__author {
+    padding-top: 30px;
+}

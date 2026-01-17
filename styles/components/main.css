@@ -1,0 +1,27 @@
+.main__container {
+    display: flex;
+    padding-top: 190px;
+    gap: 60px;
+}
+
+.main__projects {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 60px;
+}
+
+.main__number {
+    font-size: 64px;
+    width: 100px;
+}
+
+.main__info-title {
+    font-size: 44px;
+    padding-bottom: 60px;
+}
+
+.main__info-text {
+    font-size: 14px;
+    margin-top: 20px;
+}

@@ -1,0 +1,17 @@
+.integer__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 120px;
+    gap: 60px;
+}
+
+.integer__title {
+    font-size: 24px;
+    color: #838383;
+}
+
+.integer__text {
+    padding-block: 20px 60px;
+}
+

@@ -1,0 +1,22 @@
+.header {
+    background-color: #1D1D1F;
+    color: #FFFFFF;
+}
+
+.header__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 40px;
+}
+
+.header__logo {
+    font-size: 32px;
+    align-items: center;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}

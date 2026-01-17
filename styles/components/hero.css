@@ -1,0 +1,24 @@
+.hero {
+    background-color: #1D1D1F;
+    color: #FFFFFF;
+}
+
+.hero__container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-block: 147px 211px;
+}
+
+.hero__title {
+    font-size: 96px;
+}
+
+.hero__subtitle {
+    font-weight: 400px;
+}
+
+.hero__button {
+    color: #1D1D1F;
+    background-color: #FFFFFF;
+}
